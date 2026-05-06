@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivamani Kotagiri | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="cursor-glow" id="glow"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">SHIVAMANI KOTAGIRI</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="./resume.pdf" target="_blank" class="nav-cta">Resume ↓</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#skills" onclick="toggleMenu()">Skills</a>
+  <a href="#projects" onclick="toggleMenu()">Projects</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+  <a href="./resume.pdf" target="_blank">Resume ↓</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-eyebrow">Welcome to my portfolio</p>
+    <h1>
+      Hello, I'm<br>
+      <span class="name">Shivamani</span>
+      <div class="about-img-frame">
+          <img src="profile.jpg" alt="Shivamani Kotagiri">
+        </div>
+    </h1>
+    <p class="hero-role">Electronics & Communication Engineering Student</p>
+    <p class="hero-sub">Passionate about Web Development · IoT · AI/ML</p>
+    <div class="hero-btns">
+      <a href="./resume.pdf" target="_blank" class="btn-primary">Download Resume ↓</a>
+      <a href="#projects" class="btn-secondary">View Projects →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          Motivated Electronics and Communication Engineering student with a strong interest in
+          web development, IoT, and AI/ML. I enjoy building things that sit at the intersection
+          of hardware and software — from embedded systems to full-stack web apps.
+        </p>
+        <p>
+          Always learning, always building. Open to collaborations, internships, and exciting
+          new challenges.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">ECE</span>
+          <span class="stat-label">Engineering</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <h2 class="section-title">Skills</h2>
+    <p class="section-sub">Technologies I work with</p>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-icon">🐍</span>
+        <span class="skill-name">Python</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">☕</span>
+        <span class="skill-name">Java</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🎨</span>
+        <span class="skill-name">HTML & CSS</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">⚡</span>
+        <span class="skill-name">JavaScript</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">📡</span>
+        <span class="skill-name">IoT</span>
+      </div>
+      <div class="skill-card">
+        <span class="skill-icon">🤖</span>
+        <span class="skill-name">AI / ML</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">What I've Built</p>
+    <h2 class="section-title reveal reveal-delay-1">Featured <span>Projects</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-meta">
+          <span class="project-num">01</span>
+          <span class="project-domain">IoT & Embedded</span>
+        </div>
+        <h3>Drunk & Drive Detection and Notification System</h3>
+        <p>An embedded safety system that detects driver intoxication using MQ-series sensor data, automatically prevents vehicle operation, and sends real-time GSM alerts to predefined emergency contacts.</p>
+        <div class="project-tags">
+          <span class="tag">MQ Sensor</span>
+          <span class="tag">GSM Module</span>
+          <span class="tag">Engine Lock</span>
+          <span class="tag">Microcontroller</span>
+          <span class="tag">Arduino</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-meta">
+          <span class="project-num">02</span>
+          <span class="project-domain">IoT & Automation</span>
+        </div>
+        <h3>IoT-Based Smart Medicine Dispenser</h3>
+        <p>Designed an IoT-enabled smart medicine dispenser using ESP8266/ESP32 that automates medication scheduling with real-time cloud monitoring, mobile alerts, and an LCD user interface.</p>
+        <div class="project-tags">
+          <span class="tag">ESP8266</span>
+          <span class="tag">ESP32</span>
+          <span class="tag">Cloud IoT</span>
+          <span class="tag">LCD Display</span>
+          <span class="tag">Mobile Alerts</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-meta">
+          <span class="project-num">03</span>
+          <span class="project-domain">Hardware</span>
+        </div>
+        <h3>PCB Design & Circuit Prototyping Workshop</h3>
+        <p>Gained hands-on industry-level experience in PCB layout design, simulation, soldering, and fabrication of electronic circuits using professional EDA tools.</p>
+        <div class="project-tags">
+          <span class="tag">KiCad</span>
+          <span class="tag">Eagle</span>
+          <span class="tag">Proteus</span>
+          <span class="tag">Soldering</span>
+          <span class="tag">Schematic</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-meta">
+          <span class="project-num">04</span>
+          <span class="project-domain">Automation & Safety</span>
+        </div>
+        <h3>Smart Railway Gate Automation System</h3>
+        <p>Developed an automated railway gate system with obstacle detection that uses microcontroller-based control and audio-visual alerts to significantly reduce accidents and human error at crossings.</p>
+        <div class="project-tags">
+          <span class="tag">Sensors</span>
+          <span class="tag">Microcontroller</span>
+          <span class="tag">Safety System</span>
+          <span class="tag">Automation</span>
+          <span class="tag">Obstacle Detection</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-sub">Let's build something together</p>
+    <div class="contact-box">
+      <p class="contact-text">I'm open to internships, collaborations, and exciting projects. Feel free to reach out!</p>
+      <a href="mailto:shiva.v16161@gmail.com" class="btn-primary contact-btn">
+        shiva.v16161@gmail.com →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Shivamani Kotagiri</p>
+  <p class="footer-right">Made By Shivamani Kotagiri</p>
+</footer>
+
+<script>
+  // Cursor glow
+  document.addEventListener('mousemove', (e) => {
+    const glow = document.getElementById('glow');
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu toggle
+  function toggleMenu() {
+    const ham = document.getElementById('hamburger');
+    const nav = document.getElementById('mobileNav');
+    ham.classList.toggle('open');
+    nav.classList.toggle('open');
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.skill-card, .project-card, .stat-card, .about-text, .contact-box').forEach(el => {
+    el.classList.add('reveal');
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
